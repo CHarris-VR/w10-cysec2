@@ -1,0 +1,4 @@
+A soc analyst may need to sparate internal vs external traffic to gauge what type of attack is happening!
+A mistake could happen where a user inputs an invalid IP and it crashes the program by chance.
+You would need to make sure that you're accounting for internal, external and invalid ips
+(I also did a little code on the side to account for invalid ips)
